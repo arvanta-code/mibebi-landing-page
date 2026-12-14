@@ -26,3 +26,5 @@ dist-ssr
 # Cadangan aset lama (tidak perlu di repo)
 _backup
 .vercel
+
+.vercel
