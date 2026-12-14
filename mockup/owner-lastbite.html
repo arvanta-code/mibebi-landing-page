@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Layar Pemilik LastBite</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root { --o:#e8590c; --ink:#1f2328; --mut:#8a8f98; --line:#eef0f2; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: transparent; font-family: "Plus Jakarta Sans", sans-serif; color: var(--ink); }
+  .ph { width: 206px; height: 368px; background: #fff; overflow: hidden; font-size: 10px; display: flex; flex-direction: column; }
+  .sb { display: flex; justify-content: space-between; padding: 9px 16px 0 18px; height: 26px; font-size: 10px; font-weight: 600; }
+  .sb i { width: 17px; height: 8px; border: 1px solid var(--ink); border-radius: 2.5px; position: relative; display: inline-block; }
+  .sb i::after { content: ""; position: absolute; inset: 1px 4px 1px 1px; background: var(--ink); border-radius: 1px; }
+  .top { padding: 6px 14px 10px; display: flex; justify-content: space-between; align-items: center; }
+  .top b { font-size: 13px; }
+  .live { display: flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 600; color: #15803d; }
+  .live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+  .hero { margin: 0 12px; background: var(--o); color: #fff; border-radius: 14px; padding: 12px; }
+  .hero small { font-size: 9px; opacity: .85; }
+  .hero strong { display: block; font-size: 20px; font-weight: 800; letter-spacing: -.02em; margin: 2px 0 8px; }
+  .bar { height: 5px; background: rgba(255,255,255,.3); border-radius: 9px; overflow: hidden; }
+  .bar i { display: block; width: 85%; height: 100%; background: #fff; border-radius: 9px; }
+  .hero p { display: flex; justify-content: space-between; margin-top: 6px; font-size: 9px; opacity: .9; }
+  .sec { display: flex; justify-content: space-between; padding: 12px 14px 4px; font-weight: 700; font-size: 10.5px; }
+  .sec span { color: var(--mut); font-weight: 500; font-size: 9px; }
+  .row { display: flex; align-items: center; gap: 8px; padding: 7px 14px; border-bottom: 1px solid var(--line); }
+  .row img { width: 30px; height: 30px; border-radius: 8px; object-fit: cover; }
+  .row div { flex: 1; }
+  .row b { font-size: 10px; font-weight: 600; display: block; }
+  .row small { color: var(--mut); font-size: 8.5px; }
+  .row em { font-style: normal; font-weight: 700; font-size: 10px; }
+  .row .done { color: #15803d; font-size: 8.5px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="ph">
+  <div class="sb"><span>20.36</span><i></i></div>
+  <div class="top"><b>LastBite</b><span class="live">Aktif sampai 21.00</span></div>
+  <div class="hero">
+    <small>Omzet dari sisa menu hari ini</small>
+    <strong>Rp286.000</strong>
+    <div class="bar"><i></i></div>
+    <p><span>17 dari 20 porsi terjual</span><span>85%</span></p>
+  </div>
+  <div class="sec">Menu LastBite <span>Terjual</span></div>
+  <div class="row"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Croissant</b><small>Rp11.000 · -50%</small></div><em>8/10</em></div>
+  <div class="row"><img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Cheesecake</b><small>Rp16.800 · -40%</small></div><em>4/5</em></div>
+  <div class="row"><img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Muffin</b><small>Rp10.500 · -30%</small></div><span class="done">Habis</span></div>
+</div>
+</body>
+</html>

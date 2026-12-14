@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 470 1560 920">
+<defs>
+<mask id="mL" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="2000"><rect width="2000" height="2000" fill="#fff"/>
+<path d="M990,1340 L1600,700" stroke="#000" stroke-width="410"/></mask>
+<mask id="mD" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="2000"><rect width="2000" height="2000" fill="#fff"/>
+<path d="M200,1390 L930,660" stroke="#000" stroke-width="410"/></mask>
+</defs>
+<g fill="none" stroke-width="270">
+<path mask="url(#mL)" stroke="#FFD0A8" stroke-linecap="round" d="M360,1230 L770,820 Q930,660 1090,820 L1250,980"/>
+<g mask="url(#mD)"><path stroke="#FFFFFF" d="M600,940 L830,1170 Q990,1330 1150,1170 L1530,770"/></g>
+<path stroke="#FFFFFF" stroke-width="230" stroke-linecap="round" stroke-linejoin="round" d="M1370,620 L1600,645 L1615,890"/>
+</g></svg>

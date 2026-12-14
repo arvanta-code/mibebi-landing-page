@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mibebi Kasir | Kasir yang bikin sisa menu tetap laku</title>
+    <meta name="description" content="Aplikasi kasir untuk resto dan kafe di Jogja. Catat transaksi, terima QRIS, dan jual sisa menu sebelum tutup lewat LastBite." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR: transparan di atas hero, putih saat di-scroll (gaya Moka) -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="#" class="navbar__logo" aria-label="Mibebi beranda">
+          <img src="/logo-mark-white.svg" alt="Mibebi" class="logo--light" />
+          <img src="/logo-mark.svg" alt="" class="logo--dark" aria-hidden="true" />
+        </a>
+        <nav class="navbar__menu" id="menu" aria-label="Menu utama">
+          <div class="nav-item has-dd">
+            <button class="nav-link" aria-expanded="false" aria-controls="dd-layanan">Layanan <span class="chev" aria-hidden="true"></span></button>
+            <div class="dropdown dropdown--rich dropdown--wide" id="dd-layanan">
+              <div class="dropdown__col">
+                <h5>Operasional Toko</h5>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg></i><div><b>Aplikasi Kasir</b><span>Catat pesanan dan bayar</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg></i><div><b>Pesan Lewat QR</b><span>Pelanggan pesan dari meja</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12"/></svg></i><div><b>Pesanan ke Dapur</b><span>Pesanan langsung ke dapur</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></i><div><b>Struk Digital</b><span>Kirim struk lewat WhatsApp</span></div></a>
+              </div>
+              <div class="dropdown__col">
+                <h5>Naikkan Penjualan</h5>
+                <a href="#" class="is-highlight"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></i><div><b>LastBite</b><span>Jual sisa menu sebelum tutup</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i><div><b>Program Member</b><span>Poin untuk pelanggan setia</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></i><div><b>Voucher &amp; Promo</b><span>Atur diskon dengan mudah</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></i><div><b>Pengingat WhatsApp</b><span>Ajak pelanggan datang lagi</span></div></a>
+              </div>
+              <div class="dropdown__col">
+                <h5>Pantau Bisnis</h5>
+                <a href="https://owner.mibebi.com"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg></i><div><b>Dashboard Pemilik</b><span>Pantau toko dari HP</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></i><div><b>Laporan Penjualan</b><span>Omzet harian sampai bulanan</span></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg></i><div><b>Kelola Banyak Cabang</b><span>Semua outlet dalam satu akun</span></div></a>
+              </div>
+            </div>
+          </div>
+          <a href="#harga" class="nav-link">Harga</a>
+          <a href="https://wa.me/628996060055" class="nav-link">Hubungi Kami</a>
+          <div class="nav-item has-dd">
+            <button class="nav-link" aria-expanded="false" aria-controls="dd-solusi">Solusi Bisnis <span class="chev" aria-hidden="true"></span></button>
+            <div class="dropdown dropdown--rich" id="dd-solusi">
+              <div class="dropdown__col">
+                <h5>Jenis Usaha</h5>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></i><div><b>Restoran</b></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></i><div><b>Kafe &amp; Kedai Kopi</b></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.6 13.11 5.79-3.21c1.89-1.05 4.79 1.78 3.71 3.71l-3.22 5.81C8.8 23.16.79 15.23 4.6 13.11Z"/><path d="m10.5 9.5-1-2.29C9.2 6.48 8.8 6 8 6H4.5C2.79 6 2 6.5 2 8.5a7.71 7.71 0 0 0 2 4.83"/><path d="M8 6c0-1.55.24-4-2-4-2 0-2.5 2.17-2.5 4"/><path d="m14.5 13.5 2.29 1c.73.3 1.21.7 1.21 1.5v3.5c0 1.71-.5 2.5-2.5 2.5a7.71 7.71 0 0 1-4.83-2"/><path d="M18 16c1.55 0 4-.24 4 2 0 2-2.17 2.5-4 2.5"/></svg></i><div><b>Bakery</b></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z"/><path d="M7 21h10"/><path d="M19.5 12 22 6"/><path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62"/><path d="M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62"/><path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62"/></svg></i><div><b>Warung Makan</b></div></a>
+                <a href="#"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></svg></i><div><b>Angkringan</b></div></a>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-dd">
+            <button class="nav-link" aria-expanded="false" aria-controls="dd-program">Program <span class="chev" aria-hidden="true"></span></button>
+            <div class="dropdown dropdown--rich" id="dd-program">
+              <div class="dropdown__col">
+                <h5>Gabung Bersama Mibebi</h5>
+                <a href="https://partner.mibebi.com"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></i><div><b>Partner</b></div></a>
+                <a href="https://member.mibebi.com"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></i><div><b>Ambassador</b></div></a>
+                <a href="https://academy.mibebi.com"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></i><div><b>Academy</b></div></a>
+                <a href="https://magang.mibebi.com"><i class="dd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></i><div><b>Karir &amp; Magang</b></div></a>
+              </div>
+            </div>
+          </div>
+          <a href="https://kasir.mibebi.com" class="nav-link navbar__login--mobile">Masuk</a>
+        </nav>
+        <div class="navbar__actions">
+          <a href="https://kasir.mibebi.com" class="navbar__login">Masuk</a>
+          <a href="https://play.google.com/store/apps/details?id=com.mibebi.mobilekasir" class="btn btn--nav">Coba Gratis</a>
+          <button class="navbar__toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="mulai" aria-roledescription="carousel" aria-label="Keunggulan Mibebi">
+        <div class="hero__light" aria-hidden="true"></div>
+        <div class="hero__dark" aria-hidden="true"></div>
+        <div class="hero__peach" aria-hidden="true"></div>
+        <div class="hero__glow" aria-hidden="true"></div>
+
+        <!-- Karakter slide 2 (desktop): menempel ke dasar hero -->
+        <div class="hero__person" aria-hidden="true">
+          <img src="/slide-lastbite.webp" alt="" width="1200" height="1500" />
+        </div>
+
+        <!-- Kelompok antrian slide 3 (desktop): menempel ke dasar hero -->
+        <div class="hero__group" aria-hidden="true">
+          <img src="/slide-antri.webp" alt="" width="1600" height="841" />
+        </div>
+
+        <div class="hero__slides">
+          <!-- Slide 1: naikkan penjualan -->
+          <div class="container hero__inner hero__slide is-active" role="group" aria-roledescription="slide" aria-label="1 dari 4">
+          <div class="hero__text">
+            <h1>Naikkan penjualan Anda setiap hari hanya dengan <span class="hl">satu aplikasi</span>.</h1>
+            <p class="hero__sub">Mibebi bantu catat penjualan dan jangkau pelanggan Anda, otomatis setiap hari.</p>
+            <div class="hero__cta">
+              <a href="https://wa.me/628996060055?text=Halo%20Mibebi%2C%20saya%20ingin%20jadwalkan%20demo%20aplikasi%20kasir." class="btn btn--white">Jadwalkan Demo</a>
+              <a href="https://wa.me/628996060055" class="btn btn--outline-white">WhatsApp Kami Sekarang!</a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <img src="/hero-devices.png" alt="Aplikasi kasir Mibebi di tablet dan website LastBite di HP" width="1979" height="1167" />
+            <div class="sales-card" aria-hidden="true">
+              <small>Penjualan hari ini</small>
+              <b data-count="2480000">Rp2.480.000</b>
+              <p><span>Dari LastBite</span><span data-count="286000" data-prefix="+Rp">+Rp286.000</span></p>
+            </div>
+            <div class="reach" aria-hidden="true">
+              <div class="reach__item">
+                <img src="/favicon.svg" alt="" />
+                <div><b>Kopi Senja <span>sekarang</span></b><p>Croissant favoritmu diskon 50%, tinggal 2 sebelum tutup.</p></div>
+              </div>
+              <div class="reach__item">
+                <img src="/favicon.svg" alt="" />
+                <div><b>Kopi Senja <span>sekarang</span></b><p>Sudah 2 minggu nggak mampir. Es kopi susu gratis 1x untukmu.</p></div>
+              </div>
+            </div>
+          </div>
+          </div>
+
+          <!-- Slide 2: LastBite -->
+          <div class="container hero__inner hero__slide hero__slide--light" role="group" aria-roledescription="slide" aria-label="2 dari 4" aria-hidden="true">
+            <div class="hero__text">
+              <h2 class="hero__title">Jual sisa menu sebelum toko tutup.</h2>
+              <p class="hero__sub"><strong class="hero__brand">LastBite</strong> membantu bisnis Anda menjual menu yang belum habis kepada pelanggan sekitar dengan harga khusus.</p>
+              <div class="hero__cta">
+                <a href="https://wa.me/628996060055?text=Halo%20Mibebi%2C%20saya%20ingin%20jadwalkan%20demo%20aplikasi%20kasir." class="btn btn--orange">Jadwalkan Demo</a>
+                <a href="https://lastbite.mibebi.com" class="btn btn--outline-orange">Pelajari Lebih Lanjut</a>
+              </div>
+            </div>
+            <div class="hero__visual hero__visual--person">
+              <img src="/slide-lastbite.webp" alt="Pemilik bakery memperlihatkan hasil penjualan LastBite di HP" width="1200" height="1500" loading="lazy" />
+            </div>
+          </div>
+          <!-- Slide 3: jangkau pelanggan -->
+          <div class="container hero__inner hero__slide hero__slide--dark" role="group" aria-roledescription="slide" aria-label="3 dari 4" aria-hidden="true">
+            <div class="hero__text">
+              <h2 class="hero__title">Jangkau lebih banyak pelanggan secara <span class="hl">otomatis</span>.</h2>
+              <p class="hero__sub">Kirim promo, pengingat, dan poin <strong class="hero__brand">member</strong> langsung dari Mibebi agar pelanggan kembali lagi.</p>
+              <div class="hero__cta">
+                <a href="https://play.google.com/store/apps/details?id=com.mibebi.mobilekasir" class="btn btn--orange">Coba Gratis Sekarang</a>
+                <a href="#" class="btn btn--outline-white">Lihat Fitur Member</a>
+              </div>
+            </div>
+            <div class="hero__visual hero__visual--group">
+              <img src="/slide-antri.webp" alt="Pelanggan mengantri di kasir yang memakai Mibebi" width="1600" height="841" loading="lazy" />
+            </div>
+          </div>
+          <!-- Slide 4: all-in-one -->
+          <div class="container hero__inner hero__slide hero__slide--peach" role="group" aria-roledescription="slide" aria-label="4 dari 4" aria-hidden="true">
+            <div class="hero__text">
+              <h2 class="hero__title">Semua kebutuhan bisnis Anda, dalam <span class="hl">satu sistem</span>.</h2>
+              <p class="hero__sub">Kasir, pesanan QR, LastBite, member, dan laporan penjualan saling terhubung di Mibebi.</p>
+              <div class="hero__cta">
+                <a href="#fitur" class="btn btn--orange">Lihat Semua Fitur</a>
+                <a href="#harga" class="btn btn--outline-orange">Lihat Harga</a>
+              </div>
+            </div>
+            <div class="hero__visual hero__visual--eco">
+              <img src="/slide-ekosistem.webp" alt="Mibebi di laptop, tablet kasir, dan HP saling terhubung" width="1400" height="902" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__controls">
+          <button class="hero__arrow" data-dir="-1" aria-label="Slide sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+          <div class="hero__dots"><button class="is-active" aria-label="Ke slide 1"></button><button aria-label="Ke slide 2"></button><button aria-label="Ke slide 3"></button><button aria-label="Ke slide 4"></button></div>
+          <button class="hero__arrow" data-dir="1" aria-label="Slide berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </div>
+      </section>
+
+      <!-- Logo klien (marquee). PLACEHOLDER: ganti dengan logo klien asli Mibebi sebelum live -->
+      <section class="clients" aria-label="Bisnis yang memakai Mibebi">
+        <p class="clients__title">Dipercaya oleh bisnis kuliner di seluruh Indonesia</p>
+        <div class="clients__viewport">
+          <ul class="clients__track">
+            <li><img src="/clients/dopamilk.webp" alt="Dopamilk" /></li>
+            <li><img src="/clients/pempek.webp" alt="Pempek" /></li>
+            <li><img src="/clients/ayam-geprek.webp" alt="Ayam Geprek Cabe Dower" /></li>
+            <li><img src="/clients/waroeng-sate.webp" alt="Waroeng Sate" /></li>
+            <li><img src="/clients/restoran-padang.webp" alt="Restoran Padang" /></li>
+            <li><img src="/clients/nasgor.webp" alt="Nasgor Special Fried Rice" /></li>
+            <li><img src="/clients/bakso.webp" alt="Bakso" /></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Fitur utama: LastBite (gaya Moka) -->
+      <section class="feature-main" id="lastbite" aria-labelledby="lastbite-title">
+        <div class="container feature-main__inner">
+          <div class="feature-main__visual">
+            <img class="feature-main__img" src="/lastbite-pelanggan.webp" alt="Pelanggan melihat menu diskon LastBite di ponsel saat berada di bakery" width="1200" height="1500" loading="lazy" />
+            <!-- Mockup HP melayang: tampilan pelanggan LastBite (contoh isi) -->
+            <div class="phone" aria-hidden="true">
+              <div class="phone__screen">
+                <div class="phone__status"><span>19.12</span><span class="phone__notch"></span><span>5G</span></div>
+                <div class="phone__head">
+                  <b>LastBite</b>
+                  <p>Roti Hangat Bakery · 250 m</p>
+                  <span class="phone__badge">Tutup pukul 21.00</span>
+                </div>
+                <ul class="phone__list">
+                  <li><img src="/thumb-roti-sobek.webp" alt="" /><div><b>Roti Sobek Susu</b><p><s>Rp24.000</s> <strong>Rp12.000</strong></p><small>Sisa 3</small></div><span class="phone__add">+</span></li>
+                  <li><img src="/thumb-croissant.webp" alt="" /><div><b>Croissant Cokelat</b><p><s>Rp22.000</s> <strong>Rp11.000</strong></p><small>Sisa 2</small></div><span class="phone__add">+</span></li>
+                  <li><img src="/thumb-roti-kacang.webp" alt="" /><div><b>Roti Kacang</b><p><s>Rp16.000</s> <strong>Rp8.000</strong></p><small>Sisa 4</small></div><span class="phone__add">+</span></li>
+                </ul>
+                <div class="phone__cta">Pesan 2 item · Rp23.000</div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-main__text">
+            <h2 class="feature-main__title" id="lastbite-title">Naikkan penjualan harian bisnis Anda dengan LastBite</h2>
+            <p class="feature-main__desc">Kami membantu Anda menjangkau pelanggan di sekitar toko dengan penawaran harga khusus, sehingga Anda bisa menjual lebih banyak setiap hari.</p>
+            <a href="https://lastbite.mibebi.com" class="feature-main__link">Pelajari <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </section>
+          <!-- Layanan Mibebi (gaya Majoo) -->
+      <section class="eco" id="layanan" aria-labelledby="eco-title">
+        <div class="container">
+          <div class="eco__box">
+            <div class="eco__intro">
+              <span class="eco__eyebrow">Layanan Mibebi</span>
+              <h2 class="eco__title" id="eco-title">Satu sistem untuk seluruh kebutuhan bisnis Anda</h2>
+              <a href="#fitur" class="eco__more">Pelajari lebih lanjut <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+            <ul class="eco__list">
+              <li><a class="eco__item" href="https://kasir.mibebi.com"><span class="eco__name"><img src="/logo-mark.svg" alt="" />Kasir</span><span class="eco__desc">Transaksi cepat di toko</span><svg class="eco__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="eco__item" href="https://owner.mibebi.com"><span class="eco__name"><img src="/logo-mark.svg" alt="" />Dashboard Pemilik</span><span class="eco__desc">Pantau penjualan dari mana saja</span><svg class="eco__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="eco__item" href="https://lastbite.mibebi.com"><span class="eco__name"><img src="/logo-mark.svg" alt="" />LastBite</span><span class="eco__desc">Naikkan penjualan harian</span><svg class="eco__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="eco__item" href="#fitur"><span class="eco__name"><img src="/logo-mark.svg" alt="" />QR Order</span><span class="eco__desc">Pelanggan pesan langsung dari meja</span><svg class="eco__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="eco__item" href="#fitur"><span class="eco__name"><img src="/logo-mark.svg" alt="" />Member &amp; Voucher</span><span class="eco__desc">Ajak pelanggan kembali berbelanja</span><svg class="eco__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- Perbandingan: Mibebi vs aplikasi lain (gaya Majoo) -->
+      <!-- CATATAN: pastikan setiap klaim perbandingan benar sebelum live -->
+      <section class="cmp" id="kenapa" aria-labelledby="cmp-title">
+        <div class="container cmp__inner">
+          <div class="cmp__intro">
+            <span class="cmp__eyebrow">Mibebi vs aplikasi lain</span>
+            <h2 class="cmp__title" id="cmp-title">Kenapa harus Mibebi?</h2>
+            <p class="cmp__desc">Mibebi tidak hanya mencatat transaksi, tetapi juga membantu Anda menambah penjualan dan menjaga pelanggan tetap kembali.</p>
+            <div class="cmp__visual">
+              <img src="/slide-ekosistem.webp" alt="Mibebi di laptop, tablet kasir, dan HP saling terhubung" width="1400" height="902" loading="lazy" />
+            </div>
+          </div>
+          <table class="cmp__table">
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col" class="cmp__mibebi cmp__head"><img src="/logo.svg" alt="Mibebi" /></th>
+                <th scope="col" class="cmp__head cmp__head--other">Aplikasi<br />Lain</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr>
+                  <th scope="row"><span class="cmp__label">LastBite</span>Jual menu akhir hari kepada pelanggan di sekitar toko</th>
+                  <td class="cmp__mibebi"><span class="cmp__mark cmp__mark--full" aria-label="Ya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></td>
+                  <td><span class="cmp__mark cmp__mark--none" aria-label="Tidak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cmp__label">Semua dalam satu sistem</span>Kasir, QR order, member, dan laporan saling terhubung</th>
+                  <td class="cmp__mibebi"><span class="cmp__mark cmp__mark--full" aria-label="Ya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></td>
+                  <td><span class="cmp__mark cmp__mark--part" aria-label="Sebagian"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"/></svg></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cmp__label">Program member</span>Poin dan voucher dikirim otomatis kepada pelanggan</th>
+                  <td class="cmp__mibebi"><span class="cmp__mark cmp__mark--full" aria-label="Ya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></td>
+                  <td><span class="cmp__mark cmp__mark--part" aria-label="Sebagian"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"/></svg></span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cmp__label">Dukungan lokal</span>Tim siap membantu langsung melalui WhatsApp</th>
+                  <td class="cmp__mibebi"><span class="cmp__mark cmp__mark--full" aria-label="Ya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></td>
+                  <td><span class="cmp__mark cmp__mark--part" aria-label="Sebagian"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"/></svg></span></td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <!-- Testimoni (gaya Moka). MOCKUP: foto (Unsplash), nama, dan kutipan masih contoh. Ganti dengan testimoni asli sebelum live -->
+      <section class="testi" id="testimoni" aria-labelledby="testi-title">
+        <h2 class="testi__title" id="testi-title">Dipercaya pebisnis kuliner di seluruh Indonesia</h2>
+        <div class="testi__track" tabindex="0" aria-label="Daftar testimoni, geser untuk melihat lainnya">
+            <article class="testi__card">
+              <div class="testi__photo"><img src="/testimoni/pemilik-1.webp" alt="" width="560" height="700" loading="lazy" /></div>
+              <div class="testi__body">
+                <img class="testi__logo" src="/clients/dopamilk.webp" alt="Dopamilk" />
+                <h3 class="testi__name">Rizky Pratama</h3>
+                <p class="testi__role">Pemilik Dopamilk</p>
+                <blockquote class="testi__quote">"Transaksi di kasir jadi jauh lebih cepat, terutama saat ramai. Laporan penjualan harian juga bisa saya pantau langsung dari ponsel."</blockquote>
+              </div>
+            </article>
+            <article class="testi__card">
+              <div class="testi__photo"><img src="/testimoni/pemilik-2.webp" alt="" width="560" height="700" loading="lazy" /></div>
+              <div class="testi__body">
+                <img class="testi__logo" src="/clients/waroeng-sate.webp" alt="Waroeng Sate" />
+                <h3 class="testi__name">Sari Wulandari</h3>
+                <p class="testi__role">Pemilik Waroeng Sate</p>
+                <blockquote class="testi__quote">"Program member membuat pelanggan lebih sering kembali. Poin dan voucher terkirim otomatis tanpa perlu dicatat manual."</blockquote>
+              </div>
+            </article>
+            <article class="testi__card">
+              <div class="testi__photo"><img src="/testimoni/pemilik-3.webp" alt="" width="560" height="700" loading="lazy" /></div>
+              <div class="testi__body">
+                <img class="testi__logo" src="/clients/nasgor.webp" alt="Nasgor" />
+                <h3 class="testi__name">Andi Saputra</h3>
+                <p class="testi__role">Pemilik Nasgor Special</p>
+                <blockquote class="testi__quote">"Dengan LastBite, menu yang belum terjual di akhir hari tetap bisa laku. Penjualan harian kami jadi lebih stabil."</blockquote>
+              </div>
+            </article>
+            <article class="testi__card">
+              <div class="testi__photo"><img src="/testimoni/pemilik-4.webp" alt="" width="560" height="700" loading="lazy" /></div>
+              <div class="testi__body">
+                <img class="testi__logo" src="/clients/bakso.webp" alt="Bakso" />
+                <h3 class="testi__name">Dewi Lestari</h3>
+                <p class="testi__role">Pemilik Bakso</p>
+                <blockquote class="testi__quote">"Semua data dari kasir, pesanan QR, sampai laporan sudah terhubung. Saya tidak perlu lagi merekap penjualan setiap malam."</blockquote>
+              </div>
+            </article>
+        </div>
+        <div class="testi__nav">
+          <p class="testi__count" aria-live="polite"><b>01</b> / <span>04</span></p>
+          <button class="testi__btn" data-dir="-1" aria-label="Testimoni sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+          <button class="testi__btn" data-dir="1" aria-label="Testimoni berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </div>
+      </section>
+      <!-- CTA penutup (gaya Majoo) -->
+      <section class="cta-end" id="kontak" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-end__box">
+            <div class="cta-end__visual">
+              <img src="/tim-support.webp" alt="Tim support Mibebi siap membantu" width="1100" height="895" loading="lazy" />
+            </div>
+            <div class="cta-end__text">
+              <h2 class="cta-end__title" id="cta-title">Punya pertanyaan?<br />Kami siap membantu</h2>
+              <p class="cta-end__desc">Dapatkan informasi lebih lengkap tentang aplikasi kasir Mibebi.</p>
+              <a href="#kenapa" class="cta-end__pill"><b>Masih ragu?</b> Lihat kenapa pebisnis memilih Mibebi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              <div class="cta-end__actions">
+                <a href="https://wa.me/628996060055?text=Halo%20Mibebi%2C%20saya%20ingin%20jadwalkan%20demo%20aplikasi%20kasir." class="btn btn--orange">Jadwalkan Demo</a>
+                <a href="https://wa.me/628996060055?text=Halo%20Mibebi%2C%20saya%20ingin%20bertanya%20tentang%20aplikasi%20kasir." class="btn cta-end__ghost">Hubungi Kami</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (gaya Moka) -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <img src="/logo-mark-white.svg" alt="Mibebi" />
+          <p>Aplikasi kasir untuk resto dan kafe yang membantu menaikkan penjualan setiap hari.</p>
+          <div class="footer__contact">
+            <a href="https://wa.me/628996060055">+62 899-6060-055</a>
+            <span>Yogyakarta, Indonesia</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.mibebi.mobilekasir" class="store-badge" aria-label="Unduh di Google Play">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FBBC04" d="m17 8.4-3.6 3.6 3.6 3.6 4-2.3c.7-.4.7-1.4 0-1.8z"/><path fill="#4285F4" d="M3.6 22.2 13.4 12l3.6 3.6L5 22.3c-.5.3-1 .2-1.4-.1z"/><path fill="#EA4335" d="M3.6 1.8c.4-.3.9-.4 1.4-.1l12 6.7-3.6 3.6z"/></svg>
+            <span><small>GET IT ON</small>Google Play</span>
+          </a>
+        </div>
+        <div class="footer__col">
+          <h4>Produk</h4>
+          <a href="https://kasir.mibebi.com">Kasir</a>
+          <a href="https://owner.mibebi.com">Dashboard Pemilik</a>
+          <a href="https://lastbite.mibebi.com">LastBite</a>
+          <a href="#fitur">QR Order</a>
+          <a href="#fitur">Member &amp; Voucher</a>
+        </div>
+        <div class="footer__col">
+          <h4>Solusi Bisnis</h4>
+          <a href="#">Restoran</a>
+          <a href="#">Kafe &amp; Kedai Kopi</a>
+          <a href="#">Bakery</a>
+          <a href="#">Warung Makan</a>
+        </div>
+        <div class="footer__col">
+          <h4>Perusahaan</h4>
+          <a href="#">Tentang Kami</a>
+          <a href="https://partner.mibebi.com">Partner</a>
+          <a href="https://member.mibebi.com">Ambassador</a>
+          <a href="https://academy.mibebi.com">Academy</a>
+          <a href="https://magang.mibebi.com">Karir &amp; Magang</a>
+        </div>
+        <div class="footer__col">
+          <h4>Bantuan</h4>
+          <a href="#harga">Harga</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://wa.me/628996060055">Hubungi Kami</a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="footer__copy">© 2026 PT Inovasi Multikarya Nusantara</span>
+        <div class="footer__legal">
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat dan Ketentuan</a>
+        </div>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/mibebikasir/" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 3.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.4.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.4.1-4 .1s-3 0-4-.1c-2.8-.1-4-1.4-4.1-4.1-.1-1-.1-1.4-.1-4s0-3 .1-4C4 5.3 5.3 4 8 3.9c1-.1 1.4-.1 4-.1zM12 2C9.3 2 8.9 2 7.900 2.1 4.2 2.2 2.2 4.2 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.1 3.7 2.1 5.7 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.7-.1 5.7-2.1 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.1-3.7-2.1-5.7-5.8-5.8C15.1 2 14.7 2 12 2z"/></svg>
+          </a>
+          <a href="https://wa.me/628996060055" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/628996060055" class="wa-float" aria-label="Chat via WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+    </a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

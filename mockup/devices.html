@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Mockup Perangkat Mibebi</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, #e8590c, #c94f12 70%, #a8400c); }
+  body.clear { background: transparent; }
+  .scene { position: relative; width: 920px; height: 560px; }
+
+  /* iPad landscape, tampak depan */
+  .ipad { position: absolute; left: 20px; top: 40px; transform: perspective(2400px) rotateY(12deg) rotateX(3deg); transform-origin: left center; width: 680px; padding: 16px; border-radius: 34px; background: #111214;
+          box-shadow: 0 0 0 1.5px #c6c9ce, 0 30px 60px -10px rgba(40,12,0,.35); }
+  .ipad::before { content: ""; position: absolute; top: 6px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #23262b; }
+  .ipad img { display: block; width: 100%; border-radius: 18px; }
+
+  /* iPhone, tampak depan */
+  .iphone { position: absolute; right: 20px; bottom: 20px; transform: rotate(3deg); width: 216px; padding: 8px; border-radius: 40px; background: #111214;
+            box-shadow: 0 0 0 1.5px #9ea2a8, 0 30px 50px -10px rgba(40,12,0,.4); }
+  .iphone img { display: block; width: 100%; border-radius: 32px; }
+  .iphone .island { position: absolute; top: 17px; left: 50%; transform: translateX(-50%); width: 64px; height: 19px; background: #000; border-radius: 99px; }
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="ipad"><img src="export/layar-kasir-tablet.png" alt="Layar kasir Mibebi" /></div>
+  <div class="iphone"><img src="export/layar-lastbite-hp.png" alt="Website LastBite" /><span class="island"></span></div>
+</div>
+<script>if (location.hash === '#clear') document.body.classList.add('clear')</script>
+</body>
+</html>

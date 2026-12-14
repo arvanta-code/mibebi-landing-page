@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Dashboard Pemilik Mibebi</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root { --o:#e8590c; --ol:#ffa24a; --ink:#1f2328; --mut:#8a8f98; --line:#eef0f2; --bg:#f6f7f9; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: transparent; font-family: "Plus Jakarta Sans", sans-serif; color: var(--ink); }
+  .scr { width: 800px; height: 500px; background: var(--bg); display: grid; grid-template-columns: 150px 1fr; font-size: 11px; overflow: hidden; }
+
+  .side { background: #fff; border-right: 1px solid var(--line); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; margin: 0 6px 16px; }
+  .brand img { width: 24px; }
+  .nav { padding: 8px 10px; border-radius: 8px; color: var(--mut); font-weight: 500; }
+  .nav.on { background: #fff1e6; color: var(--o); font-weight: 600; }
+  .outlet { margin-top: auto; padding: 10px; border-radius: 10px; background: var(--bg); }
+  .outlet b { display: block; font-size: 11px; }
+  .outlet small { color: var(--mut); font-size: 9.5px; }
+
+  .main { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .top h1 { font-size: 17px; font-weight: 700; }
+  .top small { color: var(--mut); display: block; font-size: 10px; margin-top: 2px; }
+  .range { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 10px; }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .kpi { background: #fff; border-radius: 12px; padding: 12px; border: 1px solid var(--line); }
+  .kpi small { color: var(--mut); font-size: 9.5px; }
+  .kpi b { display: block; font-size: 15px; font-weight: 700; margin: 4px 0 3px; letter-spacing: -.01em; }
+  .kpi em { font-style: normal; font-size: 9px; font-weight: 600; color: #15803d; }
+  .kpi.hl { background: var(--o); border-color: var(--o); color: #fff; }
+  .kpi.hl small, .kpi.hl em { color: rgba(255,255,255,.85); }
+
+  .row { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; flex: 1; min-height: 0; }
+  .card { background: #fff; border-radius: 12px; border: 1px solid var(--line); padding: 12px 14px; display: flex; flex-direction: column; }
+  .card h3 { font-size: 11.5px; font-weight: 700; display: flex; justify-content: space-between; }
+  .card h3 span { color: var(--mut); font-weight: 500; font-size: 9.5px; }
+  .chart { flex: 1; display: flex; align-items: flex-end; gap: 12px; padding: 14px 4px 0; }
+  .bar { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; height: 100%; justify-content: flex-end; }
+  .bar i { width: 100%; border-radius: 6px 6px 3px 3px; background: #ffe0c9; display: block; }
+  .bar i.now { background: var(--o); }
+  .bar span { color: var(--mut); font-size: 9px; }
+  .item { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .item:last-child { border-bottom: 0; }
+  .item img { width: 26px; height: 26px; border-radius: 7px; object-fit: cover; }
+  .item div { flex: 1; }
+  .item b { font-size: 10.5px; font-weight: 600; display: block; }
+  .item small { color: var(--mut); font-size: 9px; }
+  .item em { font-style: normal; font-weight: 700; font-size: 10.5px; }
+</style>
+</head>
+<body>
+<div class="scr">
+  <aside class="side">
+    <div class="brand"><img src="../public/logo-mark.svg" alt="" />Mibebi</div>
+    <div class="nav on">Ringkasan</div>
+    <div class="nav">Penjualan</div>
+    <div class="nav">Menu &amp; Stok</div>
+    <div class="nav">LastBite</div>
+    <div class="nav">Member</div>
+    <div class="nav">Laporan</div>
+    <div class="outlet"><b>Kopi Senja</b><small>2 outlet · Yogyakarta</small></div>
+  </aside>
+
+  <section class="main">
+    <div class="top">
+      <div><h1>Ringkasan bisnis</h1><small>Sabtu, 12 Desember</small></div>
+      <span class="range">7 hari terakhir</span>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi hl"><small>Penjualan</small><b>Rp14,8 jt</b><em>+12% dari minggu lalu</em></div>
+      <div class="kpi"><small>Transaksi</small><b>612</b><em>+8%</em></div>
+      <div class="kpi"><small>Dari LastBite</small><b>Rp1,9 jt</b><em>+21%</em></div>
+      <div class="kpi"><small>Member baru</small><b>48</b><em>+15%</em></div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h3>Penjualan harian <span>dalam juta rupiah</span></h3>
+        <div class="chart">
+          <div class="bar"><i style="height:52%"></i><span>Min</span></div>
+          <div class="bar"><i style="height:44%"></i><span>Sen</span></div>
+          <div class="bar"><i style="height:58%"></i><span>Sel</span></div>
+          <div class="bar"><i style="height:55%"></i><span>Rab</span></div>
+          <div class="bar"><i style="height:68%"></i><span>Kam</span></div>
+          <div class="bar"><i style="height:80%"></i><span>Jum</span></div>
+          <div class="bar"><i class="now" style="height:92%"></i><span>Sab</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Menu terlaris</h3>
+        <div class="item"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Croissant</b><small>142 terjual</small></div><em>Rp3,1 jt</em></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Cheesecake</b><small>96 terjual</small></div><em>Rp2,7 jt</em></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Donat</b><small>210 terjual</small></div><em>Rp2,1 jt</em></div>
+        <div class="item"><img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=80&h=80&fit=crop&auto=format&q=70" alt=""><div><b>Muffin</b><small>88 terjual</small></div><em>Rp1,3 jt</em></div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
